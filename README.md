@@ -34,7 +34,7 @@ python simulate_game.py --first team29_A1 --second team29_A2 --board boards/empt
 ## Evaluation Results
 Out of all 12 test commands listed above, **11 passed** (won by `team29_A2`) and **1 did not**:
 
-- **Passed (11/12):** Every matchup on `boards/empty-2x2.txt` (0.5s), `boards/empty-3x3.txt` (1.0s), and `boards/board-2x2.txt` (0.5s) against `greedy_player` and `team29_A1`—both as Player 1 and Player 2—except when playing second against `team29_A1` on `boards/board-2x2.txt`.
+- **Passed (11/12):** Every matchup on `boards/empty-2x2.txt` (0.5s), `boards/empty-3x3.txt` (1.0s), and `boards/board-2x2.txt` (0.5s) against `greedy_player` and `team29_A1` - both as Player 1 and Player 2 - except when playing second against `team29_A1` on `boards/board-2x2.txt`.
 - **Did not pass (1/12):**
   ```bash
   python simulate_game.py --first team29_A1 --second team29_A2 --board boards/board-2x2.txt --time 0.5 --quiet
