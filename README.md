@@ -1,4 +1,4 @@
-# Competitive Sudoku — Team 29
+# Competitive Sudoku - Team 29
 
 ## Overview
 `team29_A2` is a Monte Carlo Tree Search (MCTS) agent developed on the `feature/mcts` branch for the Competitive Sudoku environment (`competitive_sudoku`). It combines UCT-guided tree search, rollout simulations, and exact endgame solving when few empty cells remain on the board.
